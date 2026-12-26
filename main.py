@@ -7,9 +7,10 @@ $MAKEFUN_OUTPUT_DIR, or /output when that is not set.
 
 import os
 
-# The lie told every morning, betrayed every night: morning-me
-# promises an early night, night-me breaks it for both of them.
-# One sentence, 87 characters, inside the 1-240 character gate.
+# Morning-me promises an early night; night-me breaks it
+# for both of them, every single night. The betrayal is
+# the joke: one person, two accomplices. 87 characters,
+# inside the 1-240 character gate.
 LINE = "Every morning I tell myself I'll sleep early tonight, and every night I betray us both."
 
 
